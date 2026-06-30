@@ -1,0 +1,53 @@
+{
+  "baseUrl": "http://localhost:62381",
+  "pages": [
+    {
+      "route": "/",
+      "url": "http://localhost:62381/",
+      "ok": false,
+      "status": 404,
+      "title": "",
+      "bodyText": "Whitelabel Error Page\n\nThis application has no explicit mapping for /error, so you are seeing this as a fallback.\n\nTue Jun 30 13:09:55 IST 2026\nThere was an unexpected error (type=Not Found, status=404).",
+      "headings": [
+        "Whitelabel Error Page"
+      ],
+      "links": [],
+      "buttons": [],
+      "inputs": [],
+      "forms": [],
+      "hasError": true
+    },
+    {
+      "route": "/profile",
+      "url": "http://localhost:62381/profile",
+      "ok": false,
+      "status": 404,
+      "title": "",
+      "bodyText": "Whitelabel Error Page\n\nThis application has no explicit mapping for /error, so you are seeing this as a fallback.\n\nTue Jun 30 13:09:56 IST 2026\nThere was an unexpected error (type=Not Found, status=404).",
+      "headings": [
+        "Whitelabel Error Page"
+      ],
+      "links": [],
+      "buttons": [],
+      "inputs": [],
+      "forms": [],
+      "hasError": true
+    },
+    {
+      "route": "/register",
+      "url": "http://localhost:62381/register",
+      "ok": false,
+      "status": 404,
+      "title": "",
+      "bodyText": "Whitelabel Error Page\n\nThis application has no explicit mapping for /error, so you are seeing this as a fallback.\n\nTue Jun 30 13:09:56 IST 2026\nThere was an unexpected error (type=Not Found, status=404).",
+      "headings": [
+        "Whitelabel Error Page"
+      ],
+      "links": [],
+      "buttons": [],
+      "inputs": [],
+      "forms": [],
+      "hasError": true
+    }
+  ]
+}
